@@ -1,0 +1,4 @@
+__pycache__/
+.remoteok-first-result.json
+.env
+results.json

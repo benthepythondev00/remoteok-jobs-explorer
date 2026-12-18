@@ -1,0 +1,137 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "RemoteOK sample row (inferred from Actor source, not a platform guarantee)",
+  "type": "object",
+  "required": [
+    "job_id",
+    "title",
+    "company",
+    "location",
+    "remote",
+    "tags",
+    "salary_min",
+    "salary_max",
+    "currency",
+    "posted_at",
+    "description",
+    "url",
+    "company_logo",
+    "source",
+    "search"
+  ],
+  "properties": {
+    "job_id": {
+      "type": "string",
+      "description": "Use the source ID for deduplication. The Actor falls back to the slug."
+    },
+    "title": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Position or title, with markup removed."
+    },
+    "company": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Employer name as supplied by the feed."
+    },
+    "location": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Free text. A remote job can still restrict where you work."
+    },
+    "remote": {
+      "type": "boolean",
+      "description": "True for these Remote OK records. Check location separately."
+    },
+    "tags": {
+      "type": "array",
+      "description": "The tag filter searches the space-separated list by substring.",
+      "items": {
+        "type": "string"
+      }
+    },
+    "salary_min": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Lower bound as supplied. Treat a zero pair as unreported."
+    },
+    "salary_max": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Upper bound. Check both endpoints before computing a midpoint."
+    },
+    "currency": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "May be absent even with positive bounds. Never assume USD."
+    },
+    "posted_at": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Source posting date or original text if parsing fails."
+    },
+    "description": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Normalized text. The keyword can match here without appearing in the title."
+    },
+    "url": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Remote OK listing or the application URL when missing."
+    },
+    "company_logo": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Optional logo URL. The explorer never fetches it."
+    },
+    "source": {
+      "type": "string",
+      "description": "Attribute listings to Remote OK and keep the original link."
+    },
+    "search": {
+      "type": "object",
+      "description": "The three filter values used for this row. Empty values become null.",
+      "properties": {
+        "keyword": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "tag": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "location": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "title": "RemoteOK Jobs Scraper Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "keyword": {
+      "title": "Keyword",
+      "type": "string",
+      "description": "Optional keyword to filter jobs, for example python, react, data, product, sales, marketing or devops.",
+      "editor": "textfield",
+      "default": "python",
+      "prefill": "python"
+    },
+    "tag": {
+      "title": "Tag",
+      "type": "string",
+      "description": "Optional RemoteOK tag filter such as python, javascript, react, design, marketing or sales.",
+      "editor": "textfield"
+    },
+    "location": {
+      "title": "Location text",
+      "type": "string",
+      "description": "Optional location text filter. Leave empty to include worldwide remote jobs.",
+      "editor": "textfield"
+    },
+    "maxResults": {
+      "title": "Max results",
+      "type": "integer",
+      "description": "Maximum number of matching jobs to return.",
+      "default": 50,
+      "prefill": 10,
+      "minimum": 1,
+      "maximum": 500,
+      "editor": "number"
+    }
+  },
+  "required": []
+}

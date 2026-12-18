@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; font-src data:; img-src data:; base-uri 'none'; form-action 'none'">
+<title>RemoteOK Jobs Scraper JSON schema explorer and API examples</title>
+<meta name="description" content="Trace Remote OK job matches by title, description and tag. Inspect 15 output fields and generate capped Python and curl requests for the Apify Actor.">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"RemoteOK Jobs Scraper JSON schema explorer","applicationCategory":"DeveloperApplication","operatingSystem":"Any modern browser","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"isBasedOn":"https://apify.com/benthepythondev/remoteok-jobs-scraper"}</script>
+<style>{{style}}
+@font-face{font-family:Plex;src:url(data:font/woff2;base64,{{font}}) format("woff2");font-weight:100 700;font-display:swap}
+</style>
+</head>
+<body>
+<header><div class="wrap line"><div class="brand"><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="3" d="M10 4H4v24h6M22 4h6v24h-6M9 11h14M9 16h9M9 21h14"/></svg>RemoteOK Jobs Scraper</div>
+<a href="https://apify.com/benthepythondev/remoteok-jobs-scraper">View Actor on Apify</a></div></header>
+<main class="wrap">
+<h1>JSON schema explorer</h1>
+<p class="intro">Find out why a job matches, then copy the request. This preview runs offline with five fictional jobs.</p>
+<div class="work">
+<section class="form"><div class="line"><h2>Job filters</h2><button id="reset">Reset</button></div>
+<div class="inputs">
+<label>Keyword<input id="keyword" placeholder="Any keyword" autocomplete="off"></label>
+<label>Tag<input id="tag" placeholder="Any tag" autocomplete="off"></label>
+<label>Location<input id="location" placeholder="Any location" autocomplete="off"></label>
+<label>Max results<input id="maxResults" type="number" min="1" max="500" step="1" required></label>
+</div>
+<p id="estimate" role="status"></p>
+</section>
+<section class="request">
+<div class="line"><nav aria-label="Request format"><button data-mode="json" aria-pressed="true">JSON</button><button data-mode="python" aria-pressed="false">Python</button><button data-mode="shell" aria-pressed="false">curl</button></nav>
+<button id="copy">Copy</button></div>
+<pre tabindex="0" id="code" aria-label="Generated request"></pre>
+<div class="line"><small id="hint"></small><button id="save">Download</button></div>
+</section></div>
+<div class="line title"><h2>Match trace</h2><span id="count" aria-live="polite"></span></div>
+<p id="explain">Select a job to inspect its fields. Highlighted text shows where each filter matched.</p>
+<div id="trace"></div>
+<section class="fields" id="fields"><div class="line title"><h2 id="record">Output fields</h2><select id="schema" aria-label="Schema view"><option value="row">Job fields</option><option value="input">Input schema</option><option value="dataset">Dataset view</option><option value="output">Output link</option><option value="raw">Job JSON</option></select></div>
+<p id="note"></p>
+<input type="search" aria-label="Find a field" placeholder="Find a field" id="find">
+<div id="details"></div></section>
+<details><summary>How do I run the request?</summary>
+<p>Choose Python, download jobs.py and run <code>python jobs.py --schema</code> for a free check. To start a paid run, set <code>APIFY_TOKEN</code> in your terminal and run <code>python jobs.py --run</code>. curl runs immediately with the same token. Keep it out of this page.</p>
+<p>The Actor searches the original feed before stripping HTML. Sample matching uses clean text. A keyword can match the title, employer, description, location or tags. Tag and location further narrow those matches. Clear all three for a broad search.</p>
+</details>
+<footer>Build 1.0.3 · <a href="https://apify.com/benthepythondev/remoteok-jobs-scraper/input-schema">Live input schema</a> · Source <a href="https://remoteok.com/api">Remote OK feed</a></footer>
+</main>
+<script id="bundle" type="application/json">{{data}}</script>
+<script>{{app}}</script>
+</body></html>

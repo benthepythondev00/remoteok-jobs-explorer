@@ -1,0 +1,120 @@
+[
+  {
+    "job_id": "demo-0",
+    "title": "Python platform engineer",
+    "company": "Aster Relay",
+    "location": "Europe",
+    "remote": true,
+    "tags": [
+      "python",
+      "devops"
+    ],
+    "salary_min": 0,
+    "salary_max": 0,
+    "currency": null,
+    "posted_at": "2026-12-18",
+    "description": "Build deployment tools for distributed teams.",
+    "url": null,
+    "company_logo": null,
+    "source": "RemoteOK",
+    "search": {
+      "keyword": null,
+      "tag": null,
+      "location": null
+    }
+  },
+  {
+    "job_id": "demo-1",
+    "title": "Data quality analyst",
+    "company": "Maple Works",
+    "location": "US Only",
+    "remote": true,
+    "tags": [
+      "data",
+      "sql"
+    ],
+    "salary_min": 88000,
+    "salary_max": 115000,
+    "currency": null,
+    "posted_at": "2026-12-17",
+    "description": "Check reporting pipelines with Python and SQL.",
+    "url": null,
+    "company_logo": null,
+    "source": "RemoteOK",
+    "search": {
+      "keyword": null,
+      "tag": null,
+      "location": null
+    }
+  },
+  {
+    "job_id": "demo-2",
+    "title": "Backend developer",
+    "company": "Tidal Ledger",
+    "location": "UK Only",
+    "remote": true,
+    "tags": [
+      "python",
+      "api"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "posted_at": "2026-12-16",
+    "description": "Maintain billing services and improve query plans.",
+    "url": null,
+    "company_logo": null,
+    "source": "RemoteOK",
+    "search": {
+      "keyword": null,
+      "tag": null,
+      "location": null
+    }
+  },
+  {
+    "job_id": "demo-3",
+    "title": "Product designer",
+    "company": "Harbor Type",
+    "location": "Worldwide",
+    "remote": true,
+    "tags": [
+      "design"
+    ],
+    "salary_min": 0,
+    "salary_max": 0,
+    "currency": null,
+    "posted_at": "2026-12-15",
+    "description": "Test job search workflows with recruiters.",
+    "url": null,
+    "company_logo": null,
+    "source": "RemoteOK",
+    "search": {
+      "keyword": null,
+      "tag": null,
+      "location": null
+    }
+  },
+  {
+    "job_id": "demo-4",
+    "title": "Operations lead",
+    "company": "Elm Freight",
+    "location": null,
+    "remote": true,
+    "tags": [
+      "operations"
+    ],
+    "salary_min": 0,
+    "salary_max": 0,
+    "currency": null,
+    "posted_at": "2026-12-14",
+    "description": "Plan delivery routes and staff schedules.",
+    "url": null,
+    "company_logo": null,
+    "source": "RemoteOK",
+    "search": {
+      "keyword": null,
+      "tag": null,
+      "location": null
+    }
+  }
+]

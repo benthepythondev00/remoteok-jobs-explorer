@@ -1,0 +1,10 @@
+#!/bin/sh
+set -eu
+: "${APIFY_TOKEN:?Set APIFY_TOKEN locally before running this paid request}"
+curl --fail-with-body --silent --show-error --max-time 320 \
+  -H "Authorization: Bearer $APIFY_TOKEN" \
+  -H 'Content-Type: application/json' \
+  '@API@/run-sync-get-dataset-items?format=json&maxTotalChargeUsd=@CAP@' \
+  --data-binary @- <<'REMOTEOK_JSON'
+@BODY@
+REMOTEOK_JSON
